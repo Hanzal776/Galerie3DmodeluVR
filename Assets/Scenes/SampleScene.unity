@@ -1752,6 +1752,63 @@ MonoBehaviour:
     serializedVersion: 2
     m_Bits: 4294967295
   m_RaycastTriggerInteraction: 1
+--- !u!1001 &894852500
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 377366946e42bf94fa676c8e69ca6179, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -2.825
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 377366946e42bf94fa676c8e69ca6179, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.683
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 377366946e42bf94fa676c8e69ca6179, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -7.476
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 377366946e42bf94fa676c8e69ca6179, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 377366946e42bf94fa676c8e69ca6179, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 377366946e42bf94fa676c8e69ca6179, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 377366946e42bf94fa676c8e69ca6179, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 377366946e42bf94fa676c8e69ca6179, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 377366946e42bf94fa676c8e69ca6179, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 377366946e42bf94fa676c8e69ca6179, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 377366946e42bf94fa676c8e69ca6179, type: 3}
+      propertyPath: m_Name
+      value: zbran
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 377366946e42bf94fa676c8e69ca6179, type: 3}
 --- !u!1 &947177540
 GameObject:
   m_ObjectHideFlags: 0
@@ -1971,7 +2028,7 @@ Transform:
   m_GameObject: {fileID: 954737578}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 1.069, y: 0.276, z: 0.496}
+  m_LocalPosition: {x: 2.26, y: 0.276, z: -0.76}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -2008,7 +2065,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RuntimeModelLoader
   catalogUrl: https://poly.pizza
   spawnPoint: {fileID: 954737579}
+  deleteDownloadedOnQuit: 1
   addGrabInteractable: 1
+  addVRModelAdapter: 1
 --- !u!4 &1146505005
 Transform:
   m_ObjectHideFlags: 0
@@ -2054,7 +2113,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 68d61019380c4c744b47d42988ef8418, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 3.51
+      value: 3.48
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 68d61019380c4c744b47d42988ef8418, type: 3}
       propertyPath: m_LocalRotation.w
@@ -2161,6 +2220,7 @@ MonoBehaviour:
   spawnPoint: {fileID: 954737579}
   modelLoader: {fileID: 1146505004}
   webCatalogButtonLabel: Web Modely
+  clipboardButtonLabel: "Na\u010D\xEDst URL"
 --- !u!114 &1203371934
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2409,8 +2469,8 @@ Transform:
   m_GameObject: {fileID: 1343716255}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -0.5591, y: 0, z: 0.91582}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalPosition: {x: -8.02, y: 0, z: -9.8}
+  m_LocalScale: {x: 4.695795, y: 1.228911, z: 5.3771005}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -3384,3 +3444,4 @@ SceneRoots:
   - {fileID: 1203371930}
   - {fileID: 954737579}
   - {fileID: 1146505005}
+  - {fileID: 894852500}
